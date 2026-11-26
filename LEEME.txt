@@ -1,0 +1,40 @@
+MI CONTROL FINANCIERO — PAQUETE CORREGIDO PARA GITHUB PAGES
+
+ESTRUCTURA
+Todos los archivos están directamente en la raíz del ZIP. No hay subcarpetas.
+- index.html
+- manifest.json
+- sw.js
+- logo.png
+- icon-192.png
+- icon-512.png
+- favicon-48.png
+- LEEME.txt
+
+CORRECCIÓN DE IMPRESIÓN
+Se corrigió la hoja de estilos de impresión. Antes se ocultaba la sección principal
+de Informes porque era un elemento .page, y eso podía dejar la vista previa de
+Android prácticamente en blanco. Ahora se fuerza la visualización del contenedor
+de informes y de su contenido. El botón de impresión también prepara el informe,
+espera el renderizado del logotipo y después abre la vista de impresión.
+
+PUBLICACIÓN
+1. Descomprimí el ZIP.
+2. Subí TODOS los archivos directamente a la raíz del repositorio GitHub.
+3. En GitHub: Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Esperá a que GitHub Pages publique el sitio.
+
+ACTUALIZACIÓN SI YA TENÍAS LA APP INSTALADA
+1. Reemplazá los archivos anteriores por los de este ZIP en el mismo repositorio.
+2. Abrí la dirección de GitHub Pages con conexión a Internet.
+3. Cerrá completamente la PWA y volvé a abrirla. El Service Worker usa una nueva
+   versión de caché para descargar esta corrección.
+4. Entrá a Informes, seleccioná el período, tocá “Preparar informe” y luego
+   “Imprimir / Guardar PDF”.
+
+IMPORTANTE
+- El informe se genera con los registros guardados en ese dispositivo.
+- Para probarlo, ingresá un ingreso y un gasto, elegí el día correspondiente
+  como rango Desde/Hasta, prepará el informe y luego imprimí.
+- No borres los datos del navegador ni desinstales la app antes de exportar
+  un respaldo JSON.
